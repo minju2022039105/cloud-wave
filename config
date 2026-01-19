@@ -7,3 +7,4 @@ Host web-server
     HostName 10.0.40.108 #예시
     User ec2-user
     IdentityFile ~/.ssh/lab-edu-key-ec2.pem
+
